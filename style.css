@@ -1,0 +1,44 @@
+@font-face{
+    font-family: 'orbitron';
+    src: url('fonts/orbitron/Orbitron-Regular.ttf') format('truetype');
+    src: url('fonts/orbitron/Orbitron-Bold.ttf') format('truetype');
+    src: url('fonts/orbitron/Orbitron-ExtraBold.ttf') format('truetype');
+    src: url('fonts/orbitron/Orbitron-Medium.ttf') format('truetype');
+    src: url('fonts/orbitron/Orbitron-SemiBold.ttf') format('truetype');
+    
+}@font-face{
+    font-family: 'spaceAge';
+    src: url('fonts/space age.ttf') format('truetype');
+}@font-face{
+    font-family: 'octoFont';
+    src: url('fonts/eightgon/Eightgon-OGn6p.ttf') format('truetype');
+}
+
+div{
+    font-family: 'orbitron';
+}a{
+    font-family: 'orbitron';
+    color:#70c7ff;
+}button{
+    font-family: 'orbitron';
+}input{
+    font-family: 'octoFont'
+}button{
+    /*background-color: #70c8ff;*/
+    background: linear-gradient(0deg, #ffffff, #70c8ff);
+    color: #a1a1a1;
+    border: 2px solid #a1a1a1;
+    border-radius:4px;
+}button:active{
+    background: linear-gradient(0deg, #70c8ff, #ffffff);
+}button:checked{
+    background: linear-gradient(0deg, #ffffff, #70ff70);
+}.outputTxt{
+    color: #70ff70;
+}header{
+    border: 2px solid #70c8ff;
+    border-radius: 10px;
+}main{
+    border: 2px solid #70c7ff;
+    border-radius: 10px;
+}
