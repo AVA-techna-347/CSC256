@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<HTML lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myInfo</title>
+    <link rel = "stylesheet" href = "format.css">
+    <link rel = "stylesheet" href = "theme.css">
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<BODY>
+    <HEADER>
+        <DIV class="container">
+            <IMG src="images/UAT Logo.png" id="logo">
+            <H1>my Uat Information</H1>
+        </DIV>
+        <BR>
+        <A class="headerLinks" id="uat" HREF="https://www.uat.edu/" onclick="confirmOpen(event, this.href)"">UAT</A>
+        <A class="headerLinks" href = "">test 1</A>
+        <A class="headerLinks" href = "">test 2</A>
+        <BUTTON id="themeBtn"> Toggle Theme</BUTTON>
+    </HEADER>
+    <MAIN>
+        <!--Email textEntry-->
+        <DIV class="labelInput">Name: <INPUT id = "inName" required></DIV>
+        <BUTTON onClick="getName()" class="submit-btn"></BUTTON>
+        <DIV class="outputTxt" id="outName"></DIV><BR>
+
+        <!--Major textEntry-->
+        <DIV class="labelInput">Major: <INPUT id="inMajor"></DIV>
+        <BUTTON onClick="getMajor()" class="submit-btn"></BUTTON>
+        <DIV class="outputTxt" id = "outMajor"></DIV><BR>
+        
+        <!--DoI textEntry-->
+        <DIV class="labelInput">Date of Initalization (DoI): <INPUT id="inDOI"></DIV>
+        <BUTTON onClick="getDOI()" class="submit-btn"></BUTTON>
+        <DIV class="outputTxt" id = "outDOI"></DIV><BR>
+
+        <!--DoG textEntry-->
+        <DIV class="labelInput">Date of Graduation (DoG): <INPUT id="inDOG"></DIV>
+        <BUTTON onClick="getDOG()" class="submit-btn"></BUTTON>
+        <DIV class="outputTxt" id = "outDOG"></DIV><BR>
+        
+        <!--Email textEntry-->
+        <DIV class="labelInput">Email: <INPUT id="inEmail"></DIV>
+        <BUTTON onClick="getEmail()" class="submit-btn"></BUTTON>
+        <DIV class="outputTxt" id = "outEmail"></DIV>
+    
+    </MAIN>  
+</BODY>
+<SCRIPT src = "getInput.js"></SCRIPT>
+<SCRIPT src = "toggleTheme.js"></SCRIPT>
+</HTML>
