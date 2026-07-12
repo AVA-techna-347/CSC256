@@ -1,0 +1,23 @@
+
+
+body{
+    /**/
+}.labelInput{
+    display: inline;
+}#logo{
+    max-width: 100px;
+    display: inline;
+}.headerLinks{
+    margin: 7px;
+}H1{
+    display: inline;
+    font-family: 'spaceAge';
+}header{
+    padding: 20px;
+}main{
+    padding: 20px;
+}.container{
+  display: flex;
+  align-items: center; /* Vertically center text/image */
+  gap: 20px; /* Space between image and text */
+}
